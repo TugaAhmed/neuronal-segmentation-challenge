@@ -41,15 +41,6 @@ env/
 .venv/
 seg_env/
 
-# =====================================
-# Dataset folders
-# =====================================
-/data/public/train/
-/data/public/test/
-
-# Keep the original ZIP archives
-!/data/public/train.zip
-!/data/public/test.zip
 
 # Private dataset
 data/private/
