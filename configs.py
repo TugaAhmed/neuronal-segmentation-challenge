@@ -3,8 +3,8 @@ from pathlib import Path
 # Project paths
 PROJECT_DIR = Path("")
 
-PUBLIC_DIR = PROJECT_DIR / "new_dataset" / "public"
-PRIVATE_DIR = PROJECT_DIR / "new_dataset"/ "private"
+PUBLIC_DIR = PROJECT_DIR / "data" / "public"
+PRIVATE_DIR = PROJECT_DIR / "data"/ "private"
 
 TRAIN_IMAGES = PUBLIC_DIR / "train" / "images"
 TRAIN_MASKS = PUBLIC_DIR / "train" / "masks"
