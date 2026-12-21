@@ -52,7 +52,7 @@ seg_env/
 !/data/public/test.zip
 
 # Private dataset
-/private/
+data/private/
 
 # =====================================
 # Prediction outputs
