@@ -44,12 +44,12 @@ seg_env/
 # =====================================
 # Dataset folders
 # =====================================
-/data/train/
-/data/test/
+/data/public/train/
+/data/public/test/
 
 # Keep the original ZIP archives
-!/data/train.zip
-!/data/test.zip
+!/data/public/train.zip
+!/data/public/test.zip
 
 # Private dataset
 /private/
