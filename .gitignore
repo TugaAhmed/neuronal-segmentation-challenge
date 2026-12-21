@@ -1,0 +1,91 @@
+
+# =====================================
+# Python generated files
+# =====================================
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+
+# =====================================
+# Jupyter / IPython
+# =====================================
+.ipynb_checkpoints/
+.ipython/
+profile_default/
+*.ipynb~
+
+# =====================================
+# PyTorch / ML generated files
+# =====================================
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.tflite
+
+# TensorBoard
+runs/
+tensorboard/
+logs/
+
+# Experiment tracking
+wandb/
+mlruns/
+
+# =====================================
+# Virtual environments
+# =====================================
+venv/
+env/
+.venv/
+seg_env/
+
+# =====================================
+# Dataset folders
+# =====================================
+/data/train/
+/data/test/
+
+# Keep the original ZIP archives
+!/data/train.zip
+!/data/test.zip
+
+# Private dataset
+/private/
+
+# =====================================
+# Prediction outputs
+# =====================================
+predictions/
+predicted_masks/
+results/predictions/
+
+# =====================================
+# Temporary and generated files
+# =====================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# =====================================
+# Environment variables / secrets
+# =====================================
+.env
+.env.*
+!.env.example
+
+# =====================================
+# Operating system
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# IDE
+# =====================================
+.vscode/
+.idea/
