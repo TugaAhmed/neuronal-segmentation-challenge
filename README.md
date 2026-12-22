@@ -2,6 +2,12 @@
 
 # Neuronal Microscopy Segmentation
 
+## 🏆 Competition Leaderboard
+
+Track the latest competition results and compare submissions:
+
+**[View the Live Leaderboard](https://tugaahmed.github.io/neuronal-segmentation-challenge/competition/leaderboard/leaderboard.html)**
+
 ### A Benchmark for Binary Segmentation of Fluorescent Neuronal Cells
 
 [![Dataset](https://img.shields.io/badge/Dataset-Fluorescent_Neuronal_Cells_v2-green)](https://amsacta.unibo.it/7347/) [![Task](https://img.shields.io/badge/Task-Binary_Segmentation-blue)](#overview) [![Resolution](https://img.shields.io/badge/Resolution-800×600-orange)](#dataset) [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
