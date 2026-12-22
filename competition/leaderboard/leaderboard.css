@@ -1,0 +1,55 @@
+:root {
+  color-scheme: dark;
+  --bg: #0e1117;
+  --panel: #171c25;
+  --panel-hover: #1d2531;
+  --text: #edf1f7;
+  --muted: #9aa7b7;
+  --accent: #68d5aa;
+  --border: #2b3442;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+.hero {
+  padding: 52px 22px 44px;
+  border-bottom: 1px solid var(--border);
+  background: radial-gradient(900px 330px at 12% 0%, #203044, transparent),
+              radial-gradient(700px 280px at 90% 0%, #173126, transparent);
+}
+.hero-inner, .container { max-width: 1120px; margin: 0 auto; }
+.eyebrow { color: var(--accent); font-size: 12px; font-weight: 750; letter-spacing: .14em; }
+h1 { margin: 8px 0; font-size: clamp(28px, 5vw, 42px); line-height: 1.12; }
+.hero p:last-child, .hint, .footnote { color: var(--muted); }
+.container { padding: 30px 22px 60px; }
+.intro { display: flex; justify-content: space-between; align-items: end; gap: 16px; }
+h2 { margin: 0 0 4px; font-size: 23px; }
+.hint, .footnote { margin: 0; font-size: 13px; }
+.status { color: var(--muted); font-size: 13px; }
+.controls { display: flex; gap: 12px; margin: 22px 0 14px; }
+.controls input, .controls select {
+  min-height: 42px; padding: 10px 12px; border: 1px solid var(--border);
+  border-radius: 8px; background: var(--panel); color: var(--text); font: inherit;
+}
+.controls input { flex: 1; min-width: 180px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--panel); }
+table { width: 100%; border-collapse: collapse; min-width: 760px; }
+th, td { padding: 13px 15px; border-bottom: 1px solid var(--border); text-align: left; font-size: 13px; }
+th { color: var(--muted); background: #1b222d; font-weight: 650; white-space: nowrap; }
+tbody tr:hover { background: var(--panel-hover); }
+tbody tr:last-child td { border-bottom: 0; }
+td:first-child { color: var(--accent); font-weight: 750; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.empty { padding: 28px; color: var(--muted); text-align: center; }
+.footnote { margin-top: 14px; }
+@media (max-width: 650px) {
+  .intro { display: block; }
+  .controls { flex-direction: column; }
+  .controls input { width: 100%; }
+}

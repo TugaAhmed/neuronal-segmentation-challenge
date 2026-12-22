@@ -43,7 +43,7 @@ seg_env/
 
 
 # Private dataset
-data/private/
+/data/private/
 
 # =====================================
 # Prediction outputs

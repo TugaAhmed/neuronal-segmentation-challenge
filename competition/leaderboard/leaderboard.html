@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Neuronal Microscopy Segmentation competition leaderboard">
+  <title>Neuronal Microscopy Segmentation — Leaderboard</title>
+  <link rel="stylesheet" href="leaderboard.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">COMPETITION RESULTS</p>
+      <h1>Neuronal Microscopy Segmentation</h1>
+      <p>Model submissions ranked by mean binary Dice Loss on the hidden test set.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <div>
+        <h2>Leaderboard</h2>
+        <p class="hint">Lower Dice Loss indicates better segmentation overlap.</p>
+      </div>
+      <p id="status" class="status" role="status">Loading results…</p>
+    </section>
+
+    <section class="controls" aria-label="Leaderboard filters">
+      <input id="search" type="search" placeholder="Search team or model…" aria-label="Search team or model">
+      <select id="sortBy" aria-label="Sort leaderboard">
+        <option value="dice_loss">Best Dice Loss</option>
+        <option value="submission_date">Most recent</option>
+        <option value="team">Team name</option>
+      </select>
+    </section>
+
+    <section class="table-wrap">
+      <table id="leaderboard">
+        <thead>
+          <tr>
+            <th scope="col">Rank</th>
+            <th scope="col">Team</th>
+            <th scope="col">Model</th>
+            <th scope="col">Mean Dice Loss ↓</th>
+            <th scope="col">Submission date</th>
+            <th scope="col">Submitter</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+    <p class="footnote">Scores are calculated by the competition evaluation workflow using private test masks.</p>
+  </main>
+  <script src="leaderboard.js"></script>
+</body>
+</html>
